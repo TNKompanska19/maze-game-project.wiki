@@ -15,7 +15,7 @@
 </tr>
 
 <tr>
-<td><a href = "">About project</a></td>
+<td><a href = "https://github.com/TNKompanska19/maze-game-project/wiki/About-project">About project</a></td>
 <td>2</td>
 </tr>
 
