@@ -10,12 +10,12 @@
 </tr>
 
 <tr>
-<td><a href = "">Home</a></td>
+<td><a href = "https://github.com/TNKompanska19/maze-game-project/wiki">Home</a></td>
 <td>1</td>
 </tr>
 
 <tr>
-<td><a href = "">About Project </a></td>
+<td><a href = "">Authors</a></td>
 <td>2</td>
 </tr>
 
