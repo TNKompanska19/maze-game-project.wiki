@@ -1,3 +1,5 @@
+<br><br><br>
+<p align="center"><img src="https://imgur.com/1M4Ak0q.jpg" width="300" height="300" alt="Kukuruz"></p><br>
 <table align="center">
   <tr>
     <th>Participant</th>
