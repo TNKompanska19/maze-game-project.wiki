@@ -20,11 +20,16 @@
 </tr>
 
 <tr>
-<td>displaySettingsMenu()</td>
+<td>displaySettingsMenu(int counter)</td>
 <td>void</td>
 <td>Display settings menu</td>
 </tr>
 
+<tr>
+<td>displaySettingsMenuInput(char* player, char* trace, char* enemy, char* wall)</td>
+<td>void</td>
+<td>Asks the user if he wants to change the game settings</td>
+</tr>
 
 <tr>
 <td>displayNightMessage(int night)</td>
