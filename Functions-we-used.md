@@ -65,36 +65,36 @@
 <tr>
 <td>resetMaze (char* maze[], int width, int height, char wall)</td>
 <td>void</td>
-<td>-</td>
+<td>Resets the maze for it to be drawn again next level</td>
 </tr>
 
 <tr>
 <td>isInPath (int x, int y, int width, int height)</td>
 <td>int</td>
-<td>-</td>
+<td>Checks if the maze drawing function is in the width and the height of the maze</td>
 </tr>
 
 <tr>
 <td>generatePath (int x, int y, char* maze[], int width, int height, char wall)</td>
 <td>void</td>
-<td>-</td>
+<td>Draws the maze</td>
 </tr>
 
 <tr>
 <td>generateMaze( char* maze[], int width, int height, char wall)</td>
 <td>void</td>
-<td>-</td>
+<td>Initializes a dynamic array with the drawn maze</td>
 </tr>
 
 <tr>
 <td>runGame (char player, char enemy, char trace, char wall, int night)</td>
 <td>bool</td>
-<td>-</td>
+<td>Runs the game</td>
 </tr>
 
 <tr>
 <td>checkIfPossibleEnemyMove (int direction, char* maze[], int width, int height, int yEnemyPos, int xEnemyPos, char wall)</td>
 <td>int</td>
-<td>-</td>
+<td>Checks if the enemy can go in the certain direction</td>
 </tr>
 
