@@ -1,6 +1,6 @@
 <h1 align="center">Welcome to our wiki! </h1> 
 <i><h3 align = "center"> We are team Kukuruz and we want to present you our project for Maze Game Project.</h3></i> <br>
-<p align="center"><img src="https://imgur.com/1M4Ak0q.jpg" align="center"></p>
+<p align="center"><img src="https://i.imgur.com/TFtJ7hE.png" align="center" width="500"></p>
 <h2 align = "center"> We want to make it easy for you to find the info you want to know about us and our project so there is a table of contents:</h2>
 <br> <br>
 <table border = "1px solid black" align = "center" >
